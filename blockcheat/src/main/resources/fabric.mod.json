@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "blockcheat",
+  "version": "1.0.0",
+  "name": "Block Cheat Menu",
+  "description": "Client-side block give menu for your own server.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.blockcheat.client.BlockCheatClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1"
+  }
+}
